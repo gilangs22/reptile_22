@@ -1,0 +1,27 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" rx="54" fill="#0f1f19"/>
+  <rect x="54" y="58" width="792" height="1084" rx="42" fill="#eaf7f0"/>
+  <rect x="54" y="58" width="792" height="110" rx="42" fill="#1f7a52"/>
+  <text x="116" y="126" fill="#ffffff" font-family="Arial, sans-serif" font-size="38" font-weight="700">Dokumentasi Rekber</text>
+  <circle cx="762" cy="112" r="26" fill="#dff7e8"/>
+  <path d="M750 112h24M762 100v24" stroke="#1f7a52" stroke-width="7" stroke-linecap="round"/>
+  <rect x="96" y="220" width="520" height="92" rx="28" fill="#ffffff"/>
+  <text x="126" y="256" fill="#26352f" font-family="Arial, sans-serif" font-size="24" font-weight="700">Buyer luar area</text>
+  <text x="126" y="288" fill="#607168" font-family="Arial, sans-serif" font-size="20">Minta transaksi pakai rekber ya.</text>
+  <rect x="284" y="346" width="520" height="112" rx="28" fill="#d9fdd3"/>
+  <text x="318" y="386" fill="#26352f" font-family="Arial, sans-serif" font-size="24" font-weight="700">Admin</text>
+  <text x="318" y="419" fill="#607168" font-family="Arial, sans-serif" font-size="20">Bisa, dana ditahan sampai hewan</text>
+  <text x="318" y="447" fill="#607168" font-family="Arial, sans-serif" font-size="20">diterima sesuai kesepakatan.</text>
+  <rect x="96" y="510" width="570" height="124" rx="28" fill="#ffffff"/>
+  <text x="126" y="550" fill="#26352f" font-family="Arial, sans-serif" font-size="24" font-weight="700">Rekber</text>
+  <text x="126" y="584" fill="#607168" font-family="Arial, sans-serif" font-size="20">Dana buyer sudah masuk.</text>
+  <text x="126" y="613" fill="#607168" font-family="Arial, sans-serif" font-size="20">Silakan proses packing dan kirim.</text>
+  <rect x="284" y="690" width="520" height="150" rx="28" fill="#d9fdd3"/>
+  <text x="318" y="732" fill="#26352f" font-family="Arial, sans-serif" font-size="24" font-weight="700">Admin</text>
+  <text x="318" y="766" fill="#607168" font-family="Arial, sans-serif" font-size="20">Siap. Video unboxing jadi syarat</text>
+  <text x="318" y="795" fill="#607168" font-family="Arial, sans-serif" font-size="20">garansi setelah hewan diterima.</text>
+  <rect x="96" y="912" width="708" height="150" rx="32" fill="#0f1f19"/>
+  <text x="134" y="965" fill="#9ef0bf" font-family="Arial, sans-serif" font-size="28" font-weight="700">Slot foto transaksi asli</text>
+  <text x="134" y="1006" fill="#dff7e8" font-family="Arial, sans-serif" font-size="22">Ganti file ini dengan screenshot WhatsApp</text>
+  <text x="134" y="1038" fill="#dff7e8" font-family="Arial, sans-serif" font-size="22">rekber agar portofolio makin kuat.</text>
+</svg>

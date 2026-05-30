@@ -1,0 +1,15 @@
+node_modules/
+dist/
+
+.env
+.env.local
+.env.*.local
+
+*.log
+server-test.err.log
+server-test.out.log
+
+desktop.ini
+.DS_Store
+
+KERJA PRAKTEK JOKI.docx
